@@ -1,0 +1,28 @@
+# Backend
+/vendor/
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
+/backend/storage/*
+/backend/bootstrap/cache/*
+*.sqlite
+*.sqlite3
+
+# Frontend
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.vite/
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.sw?
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Laravel
+.phpunit.cache
